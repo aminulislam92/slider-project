@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Baner Slider</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+
+
+    <div class="w-125 h-75 overflow-hidden rounded-xl relative mx-auto mt-25">
+        <div id="slides" class="flex transition-transform duration-500 ease-in-out h-full">
+            <img class=" min-w-full object-cover" src="https://wowslider.com/sliders/demo-87/data1/images/landscape615428_1280.jpg" alt="image 1">
+            <img class=" min-w-full object-cover" src="https://wowslider.com/sliders/demo-87/data1/images/landscape404072_1280.jpg" alt="image 1">
+            <img class=" min-w-full object-cover" src="https://wowslider.com/sliders/demo-85/data1/images/mountains287618_1920.jpg" alt="image 1">
+        </div>
+        <div class="absolute flex justify-between -translate-y-1/2 top-1/2 w-full text-xl">
+            <button id="prev" class="bg-[#00000067] text-white py-2.5 px-2.5 rounded cursor-pointer">&#10094;</button>
+            <button id="next" class="bg-[#00000067] text-white py-2.5 px-2.5 rounded cursor-pointer">&#10095;</button>
+        </div>
+    </div>
+    
+    <!-- external js -->
+    <script src="script.js"></script>
+</body>
+</html>
+
+
